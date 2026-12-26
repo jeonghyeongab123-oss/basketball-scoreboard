@@ -1,0 +1,26 @@
+{
+  "name": "주말 농구 스코어보드",
+  "short_name": "농구 전광판",
+  "description": "터치와 음성으로 조작하는 경기장 스타일 농구 전광판 (공격시간 24/14초, 파울·보너스, 타임아웃, 쿼터별 점수표)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05070B",
+  "theme_color": "#05070B",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
